@@ -1,0 +1,6 @@
+{
+  "name": "Invoice Checkout Flow",
+  "description": "A step-by-step payment simulation flow starting with an invoice, followed by a Stripe-style checkout page, 3D Secure card verification, and a payment failure result page.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f8fafc;
+  color: #1e293b;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom utility for clean Stripe-like input focus ring */
+.stripe-input {
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  border-color: #e2e8f0;
+}
+
+.stripe-input:focus {
+  border-color: #80bee8;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(0, 116, 224, 0.15);
+}
+
